@@ -1,3 +1,5 @@
+# Key Components
+
 ### 1. DataPipeline
 
 The `DataPipeline` is the core component that allows you to define a sequence of data processing tasks. It can include both transformations and validations.
